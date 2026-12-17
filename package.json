@@ -51,17 +51,17 @@
   "dependencies": {
     "@aws-sdk/client-s3": "^3.1140.0",
     "@aws-sdk/s3-request-presigner": "^3.1140.0",
-    "@strapi/admin": "^5.55.1",
+    "@strapi/admin": "^5.61.0",
     "mime-types": "^3.0.2",
     "plaiceholder": "^3.0.0"
   },
   "devDependencies": {
     "@strapi/sdk-plugin": "^6.1.1",
-    "@strapi/strapi": "^5.55.1",
-    "@strapi/typescript-utils": "^5.55.1",
+    "@strapi/strapi": "^5.61.0",
+    "@strapi/typescript-utils": "^5.61.0",
     "@types/mime-types": "^3.0.1",
     "prettier": "^3.9.9",
-    "sharp": "^0.35.4",
+    "sharp": "^0.35.5",
     "typescript": "^6.0.3"
   },
   "peerDependencies": {
@@ -69,9 +69,20 @@
     "sharp": ">=0.30.6"
   },
   "overrides": {
+    "cross-spawn@7": "^7.1.1",
+    "fast-uri@<3.1.9": "^3.1.9",
+    "glob@>=9.0.0 <14.0.6": "^14.0.6",
+    "@hono/node-server@<2.1.3": "^2.1.3",
+    "minimatch@>=7.0.0 <11.0.8": "^11.0.8",
     "nodemailer@<9.1.1": "^9.1.1",
-    "qs@<6.16.0": "^6.16.0",
+    "qs@<6.16.1": "^6.16.1",
+    "semver@5": "^5.7.3",
+    "semver@6": "^6.3.2",
+    "semver@7": "^7.8.6",
     "sharp@<0.35.4": "^0.35.4",
-    "vite@<6.4.3": "^6.4.3"
+    "shell-quote@1": "^1.11.0",
+    "terser@5": "^5.51.3",
+    "vite@<6.4.6": "^6.4.6",
+    "zod@>=4.0.0 <4.6.6": "^4.6.6"
   }
 }
